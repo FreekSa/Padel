@@ -1,0 +1,29 @@
+:host {
+  display: block;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Global Tailwind setup */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mobile-first responsive design */
+@media (max-width: 640px) {
+  :host ::deep button {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
+
+/* Smooth transitions */
+:host ::deep * {
+  transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+}
+
+/* Prevent zoom on input focus on iOS */
+@media (max-width: 1024px) {
+  :host ::deep input {
+    font-size: 16px;
+  }
+}
